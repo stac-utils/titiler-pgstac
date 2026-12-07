@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796632459549,
+  "lastUpdate": 1796632466545,
   "repoUrl": "https://github.com/stac-utils/titiler-pgstac",
   "entries": {
     "TiTiler-pgSTAC Benchmarks": [
@@ -13286,6 +13286,79 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00033237396720972617",
             "extra": "mean: 24.626883781253106 msec\nrounds: 32"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "28bb38d9542134025b27d4f136b67e986f2a0a21",
+          "message": "fix(deps): bump the docker group across 1 directory with 2 updates (#372)\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-07T09:30:07+01:00",
+          "tree_id": "688459688b30a69bbf2fd04df34df82ea0b52bd5",
+          "url": "https://github.com/stac-utils/titiler-pgstac/commit/28bb38d9542134025b27d4f136b67e986f2a0a21"
+        },
+        "date": 1796632465809,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[0/0/0]",
+            "value": 6.148829533835963,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0013899329161766985",
+            "extra": "mean: 162.6325781999924 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[1/1/1]",
+            "value": 14.018386792171073,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0013976218798281508",
+            "extra": "mean: 71.33488430769191 msec\nrounds: 13"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[2/2/1]",
+            "value": 20.196865105209376,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0020776537953375654",
+            "extra": "mean: 49.51263449999822 msec\nrounds: 18"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[3/5/0]",
+            "value": 34.43474041927643,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008190940128753465",
+            "extra": "mean: 29.040439620686207 msec\nrounds: 29"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[4/5/9]",
+            "value": 56.82742070430583,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00045936199729471706",
+            "extra": "mean: 17.597138627905906 msec\nrounds: 43"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[5/16/5]",
+            "value": 48.724579815723224,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0010819782259381735",
+            "extra": "mean: 20.523522291664875 msec\nrounds: 24"
+          },
+          {
+            "name": "benchmark/benchmarks.py::test_benchmark_tile[6/43/31]",
+            "value": 49.51435708696727,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0014605589446963765",
+            "extra": "mean: 20.19616246341631 msec\nrounds: 41"
           }
         ]
       }
